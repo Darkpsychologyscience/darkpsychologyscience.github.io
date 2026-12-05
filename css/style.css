@@ -632,3 +632,70 @@ main {
     max-width: 18.5rem;
   }
 }
+
+/* Topic groups on the home page */
+.topic-group {
+  margin: 0 0 2.8rem;
+}
+
+.topic-group h2 {
+  margin: 0 0 1rem;
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  font-weight: 560;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.topic-group .topic-grid {
+  margin-bottom: 0;
+}
+
+/* Featured long-form player near the top of a topic page */
+.video-feature {
+  margin: 0 0 2rem;
+}
+
+.video-feature p {
+  margin: 0.6rem 0 0;
+  color: var(--ink-dim);
+  font-size: 0.98rem;
+}
+
+/* Related topics */
+.related {
+  margin: 2.2rem 0 2rem;
+}
+
+.related h2 {
+  margin: 0 0 0.75rem;
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  font-weight: 560;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.related ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.65rem;
+}
+
+.related a {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--ink-dim);
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.related a:hover {
+  border-color: var(--gold);
+  color: var(--gold-soft);
+}
